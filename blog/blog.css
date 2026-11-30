@@ -217,6 +217,23 @@
   margin-right: auto;
 }
 
+.blog-prose .blog-shots {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  margin: 32px 0;
+}
+
+.blog-prose .blog-shots img {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 240px;
+  height: auto;
+  margin: 0;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
 .blog-prose hr {
   border: none;
   border-top: 1px solid var(--border);
