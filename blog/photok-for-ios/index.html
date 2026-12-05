@@ -18,7 +18,8 @@
   <meta property="article:modified_time" content="2026-11-30" />
   <meta property="article:author" content="Leon Latsch" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="/assets/icon.png" type="image/png" />
+  <link rel="icon" href="/assets/icon.png" type="image/png" media="(prefers-color-scheme: light)" />
+  <link rel="icon" href="/assets/icon-dark.png" type="image/png" media="(prefers-color-scheme: dark)" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -58,7 +59,7 @@
   <header class="nav">
     <div class="nav-inner container">
       <a href="/" class="nav-logo">
-        <img src="/assets/icon.png" alt="Photok icon" />
+        <picture><source srcset="/assets/icon-dark.png" media="(prefers-color-scheme: dark)" /><img src="/assets/icon.png" alt="Photok icon" /></picture>
         <span>Photok</span>
       </a>
       <nav class="nav-links">
@@ -138,7 +139,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="/assets/icon.png" alt="Photok" />
+        <picture><source srcset="/assets/icon-dark.png" media="(prefers-color-scheme: dark)" /><img src="/assets/icon.png" alt="Photok" /></picture>
         <span>Photok</span>
       </div>
       <div class="footer-links">
